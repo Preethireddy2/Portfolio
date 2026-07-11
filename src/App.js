@@ -2,6 +2,8 @@ import "./App.css";
 import Home from "./components/home";
 import Education from "./components/education";
 import Project from "./components/project";
+import Internship from "./components/internship";
+import Skills from "./components/skills";
 
 function App() {
   return (
@@ -30,6 +32,15 @@ function App() {
         <section id="projects">
           <Project />
         </section>
+
+        <section id="skills">
+          <Skills />  
+        </section>
+
+        <section id="internship">
+          <Internship />
+        </section>
+
       </div>
     </div>
   );
